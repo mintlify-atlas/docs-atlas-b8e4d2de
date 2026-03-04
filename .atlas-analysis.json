@@ -1,0 +1,148 @@
+{
+  "projectType": "saas",
+  "projectName": "Omi",
+  "projectDescription": "Open-source AI wearable that captures conversations, provides summaries, action items, and executes actions automatically.",
+  "theme": "almond",
+  "primaryColor": "#ffffff",
+  "lightColor": "#f0f0f0",
+  "darkColor": "#1a1a1a",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "features"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "user-guide/mobile-app",
+              "user-guide/wearable-device",
+              "user-guide/conversations",
+              "user-guide/chat",
+              "user-guide/apps-plugins"
+            ]
+          },
+          {
+            "group": "Hardware",
+            "pages": [
+              "hardware/overview",
+              "hardware/buying-guide",
+              "hardware/build-device",
+              "hardware/flash-firmware",
+              "hardware/omi-glass"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developers",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "developers/app-setup",
+              "developers/backend-setup",
+              "developers/contribution"
+            ]
+          },
+          {
+            "group": "Building Apps",
+            "pages": [
+              "developers/apps/introduction",
+              "developers/apps/prompt-based",
+              "developers/apps/integrations",
+              "developers/apps/chat-tools",
+              "developers/apps/audio-streaming",
+              "developers/apps/oauth",
+              "developers/apps/notifications",
+              "developers/apps/submitting"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "developers/architecture/backend-overview",
+              "developers/architecture/protocol",
+              "developers/architecture/transcription",
+              "developers/architecture/chat-system"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/introduction",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Core Endpoints",
+            "pages": [
+              "api/conversations",
+              "api/memories",
+              "api/action-items",
+              "api/chat"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "api/apps",
+              "api/webhooks",
+              "api/oauth",
+              "api/notifications"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "api/transcription",
+              "api/speech-profile",
+              "api/knowledge-graph"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time audio transcription with speaker identification",
+    "AI-powered conversation summaries and action items",
+    "Mobile app with Flutter (iOS/Android)",
+    "Open-source wearable hardware (nRF chips, ESP32)",
+    "Plugin system for custom apps and integrations",
+    "Backend API with FastAPI, Firebase, Pinecone",
+    "Multi-language support and localization",
+    "WebSocket-based real-time streaming",
+    "OAuth and webhook integrations",
+    "AI personas and chat interface"
+  ],
+  "publicApiSurface": [
+    "POST /v1/transcribe - Audio transcription endpoint",
+    "GET /v1/conversations - List conversations",
+    "POST /v1/conversations - Create conversation",
+    "GET /v1/memories - Retrieve memories",
+    "POST /v1/memories - Store memory",
+    "GET /v1/action-items - List action items",
+    "POST /v1/chat - Chat with AI",
+    "GET /v1/apps - List available apps",
+    "POST /v1/apps/trigger - Trigger app webhook",
+    "POST /v1/oauth/authorize - OAuth authorization",
+    "WebSocket /listen - Real-time audio streaming",
+    "GET /v1/speech-profile - Get speech profile",
+    "POST /v1/speech-profile - Create speech profile",
+    "GET /v1/users/me - Get current user",
+    "POST /v1/notifications/token - Register notification token"
+  ]
+}
